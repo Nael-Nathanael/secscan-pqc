@@ -3,4 +3,4 @@ uvicorn==0.54.*
 reportlab==5.1.*
 # reportlab's own floor (>=9) still allows Pillow releases with critical CVEs.
 pillow==13.*
-cryptography==50.*
+cryptography==51.*
