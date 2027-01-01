@@ -1,5 +1,5 @@
 fastapi==0.162.*
-uvicorn==0.54.*
+uvicorn==0.58.*
 reportlab==5.1.*
 # reportlab's own floor (>=9) still allows Pillow releases with critical CVEs.
 pillow==13.*
